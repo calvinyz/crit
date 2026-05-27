@@ -1,0 +1,19 @@
+# Auth
+.env
+
+# Harbor job output
+jobs/
+harbor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
