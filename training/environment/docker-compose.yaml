@@ -1,0 +1,12 @@
+services:
+  main:
+    environment:
+      - GENERATOR_MODEL
+      - GENERATOR_API_BASE
+      - GENERATOR_API_KEY
+      - EVALUATOR_MODEL
+      - EVALUATOR_API_BASE
+      - EVALUATOR_API_KEY
+    volumes:
+      - ../evaluator:/evaluator
+      - ../prompts:/prompts
