@@ -39,7 +39,33 @@ export CLAUDE_CODE_OAUTH_TOKEN=sk-ant-oat01-...
 ./run.sh --prompt 03
 ```
 
-Results land in the Harbor jobs directory.
+## Results
+
+Harbor writes job output to `jobs/<timestamp>/` inside whichever directory you run `./run.sh` from (i.e. `baseline/jobs/`). That folder is gitignored.
+
+```
+jobs/2026-04-14__16-59-27/
+└── baseline-env__<id>/
+    ├── artifacts/
+    │   ├── v1.html  v1.png       # iteration 1
+    │   ├── v2.html  v2.png       # iteration 2
+    │   └── v3.html  v3.png       # iteration 3 (final)
+    └── verifier/
+        ├── reward.txt            # scalar reward in [0, 1]
+        └── scores.json           # per-iteration dimension scores
+```
+
+Quick read after a run:
+
+```bash
+# Reward
+cat jobs/*/*/verifier/reward.txt
+
+# Full scores
+cat jobs/*/*/verifier/scores.json | python3 -m json.tool
+```
+
+To write jobs elsewhere, pass `--jobs-dir <path>` to `run.sh`.
 
 ## Prompts
 
