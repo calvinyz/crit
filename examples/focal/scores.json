@@ -1,0 +1,74 @@
+{
+  "prompt": "/prompts/prompt_01.md",
+  "iterations": [
+    {
+      "design_quality": {
+        "score": 4,
+        "reason": "The parchment background (#F6F4EF), warm near-black ink, and forest green accent form a genuinely coherent identity. The editorial serif headline with italic 'clearly' is intentional and lands the notebook mood. However, the 'What Focal Does' section is a dead zone \u2014 a large bordered rectangle with nothing inside it. This isn't austere minimalism, it's an incomplete component that breaks the page's credibility. The footer is skeletal but functional. Overall the upper half earns its identity; the lower half collapses."
+      },
+      "originality": {
+        "score": 4,
+        "reason": "The Cormorant Garamond at weight 300 for a hero headline is a legitimately distinctive choice \u2014 most AI outputs default to Inter or Poppins bold. The product shot as a live CSS dark-mode timer UI instead of a stock mockup image is clever and self-referential. The forest green CTA (#3D5C38) avoids the generic blue trap entirely. The 1px border grid treatment is deliberate and earns its austerity. Held back from a 5 because the empty feature section is a massive originality void \u2014 we can't score what isn't there."
+      },
+      "craft": {
+        "score": 2,
+        "reason": "The core failure is glaring: the 'What Focal Does' section is a tall empty bordered rectangle. There are no three features, no content, nothing. This is a critical craft failure \u2014 a required section of the brief is visually present as a placeholder but content-empty. The social proof bar (4,200+ / 52 min / 4.9\u2605) is undersized and hard to read at its rendered scale. The email input and CTA button feel slightly misaligned in weight \u2014 the input is too ghostly against the parchment. The hero section itself is well-spaced, but the collapse below the fold drags the craft score down severely."
+      },
+      "brief_adherence": {
+        "score": 2,
+        "reason": "The brief explicitly required three core features explained concisely \u2014 they are entirely absent. The hero value prop ('The space to think clearly') is exactly 6 words and nails the under-10-word requirement. The email signup CTA is present. Social proof exists (user count + Product Hunt rating). Footer is present with privacy policy. But missing the three features section is a major adherence failure \u2014 that's one of four explicit content requirements, and it's completely undelivered."
+      },
+      "overall_critique": "The hero is genuinely strong and the visual identity is one of the better executions of the 'editorial notebook' brief. But this is half a page. The entire feature section must be built from scratch: three features, actual copy, actual layout \u2014 not a placeholder rectangle. Craft effort needs to go into the feature section: consider an asymmetric two-column prose layout or a numbered list format consistent with the austerity theme. Do not use cards with shadows. The email input needs more contrast against the parchment \u2014 try a 1px #1A1814 border. Fix the social proof bar legibility. The bones are right; finish the house.",
+      "failure_modes": [
+        "missing_sections",
+        "wasted_whitespace",
+        "no_visual_hierarchy"
+      ],
+      "iteration": 1
+    },
+    {
+      "design_quality": {
+        "score": 4,
+        "reason": "The parchment/off-white base with deep forest-green CTAs and ink-dark typography creates a genuinely coherent editorial identity. The three-column feature layout using numbered rows with hairline separators is a considered structural decision. Minor inconsistency: the hero app mockup (dark card on the right) feels slightly disconnected from the warm parchment palette \u2014 the near-black #1A1814 card sits in tension with the warm background without enough intentional bridging."
+      },
+      "originality": {
+        "score": 4,
+        "reason": "This avoids almost every automatic failure: no purple gradient, no generic blue CTA, no card grid for features. The roman + italic Cormorant Garamond pairing ('Distraction / Shield' in mixed weight) is a genuine typographic decision. The numbered 3-column row layout with pill-shaped feature tags is distinctive. What stops a 5: the testimonial section is compositionally standard (left kicker + right large quote), and the footer logo treatment is forgettable. The decorative oversized quotation marks in the testimonial are a mild AI-slop signal."
+      },
+      "craft": {
+        "score": 4,
+        "reason": "Hierarchy is mostly strong \u2014 the 40px stat numbers in the social proof bar, the large italic italic in features, the scaled CTA headline all work. The email input fields have real border contrast (solid 1px ink vs. the ghost treatment). Spacing between feature rows is generous and consistent. Two craft gaps: (1) the hero left column reads at very small body size \u2014 'One task. One session. No noise.' is undersized relative to the headline weight, creating a weak transition; (2) the social proof bar four-column grid has inconsistent vertical alignment on the stat labels."
+      },
+      "brief_adherence": {
+        "score": 5,
+        "reason": "All requirements satisfied: hero value proposition is under 10 words ('The space to think clearly'), three core features (Distraction Shield, Timed Sessions, Evening Review) are explained with real copy, social proof is present in two forms (stats bar + testimonial), footer includes privacy policy link, and the email CTA appears twice \u2014 once in hero, once in closing section. Brand vibe is calm and austere throughout. Zero startup clich\u00e9s detected in the copy."
+      },
+      "overall_critique": "Elevate to a 5 by resolving three specific issues: (1) Bridge the dark app mockup card to the warm parchment palette \u2014 either add a subtle warm tint to the card background or frame it with a thin warm-toned border so it doesn't read as a foreign object; (2) Scale up the hero body copy ('One task. One session.') \u2014 it disappears under the headline and weakens the punch; (3) Replace the oversized decorative quotation marks in the testimonial with a more considered treatment \u2014 they are the one element that reads as templated rather than designed. The feature tag pills are good but their border color could warm up to match the ink palette instead of reading grey.",
+      "failure_modes": [
+        "ai_slop_pattern"
+      ],
+      "iteration": 2
+    },
+    {
+      "design_quality": {
+        "score": 5,
+        "reason": "The off-white (#f0ede8) ground with deep forest-green (#2d3a2e) accents creates a genuinely coherent visual identity \u2014 calm, slightly austere, editorial. The italic serif mixed with upright serif in headlines ('think clearly,' 'No compromises,' 'Evening Review') is a deliberate typographic system, not an accident. The dark app mockup card in the hero creates intentional contrast without breaking the palette. Every section transition uses the same neutral ground so the page reads as one continuous document rather than stacked components. Minor deduction averted \u2014 this holds together unusually well."
+      },
+      "originality": {
+        "score": 5,
+        "reason": "Zero generic defaults here. The CTA button is forest green, not blue. There is no gradient anywhere. The feature section uses a numbered editorial list layout (01/02/03 with inline tags) instead of the default card grid. The hero splits asymmetrically with a live product mockup rather than the stock centered headline. The tag pills ('FOCUS MODE', 'APP BLOCKING') are outline-only in muted tones \u2014 a custom typographic decision. The social proof block is a full-bleed quote section rather than a star-rating card stack. A working designer would recognize genuine intentionality throughout."
+      },
+      "craft": {
+        "score": 4,
+        "reason": "Hierarchy is strong and consistent: display serif \u2192 italic serif \u2192 small-caps label \u2192 body \u2192 caption micro-text all occupy distinct registers. Spacing is generous and rhythmic. The stats bar (4,200+ / 52 min / 4.9\u2605 / 91%) is well-proportioned. One craft gap: the testimonial avatar ('M' initial circle) is noticeably low-fi compared to the refinement of everything else \u2014 it reads like a placeholder. The footer type is slightly too small relative to the body scale, risking readability at normal viewing distance. These are minor but real."
+      },
+      "brief_adherence": {
+        "score": 5,
+        "reason": "Hero value proposition 'The space to think clearly' is 6 words \u2014 well under 10, sharp and on-brand. Three features are present and named distinctly (Distraction Shield, Timed Sessions, Evening Review) with concise copy. Social proof appears twice \u2014 stat bar with user count and a named testimonial with publication credit. Email signup CTA 'Start for free' appears in hero and is repeated in the closing section. Footer contains privacy policy and terms links. 'No credit card required' is present beneath both CTAs. Every brief requirement is satisfied with no clich\u00e9s like 'supercharge.'"
+      },
+      "overall_critique": "This is a genuinely strong execution \u2014 one of the better AI-generated landing pages I've reviewed. To push it to a portfolio-worthy artifact: replace the 'M' avatar placeholder with a real photo or a more resolved monogram lockup; tighten the footer type size to match the body rhythm; and consider whether the closing section headline ('Begin with one hour of clarity') needs the italic break to be visually distinct from the hero \u2014 right now it reads as a repeat of the same typographic move rather than an escalation. The product mockup in the hero could show more UI detail to reward close inspection.",
+      "failure_modes": [],
+      "iteration": 3
+    }
+  ]
+}
