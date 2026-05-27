@@ -89,6 +89,25 @@ Calibrate it by populating `evaluator/few_shot_examples/` with graded examples a
 
 ---
 
+## Example output
+
+Prompt 01 — Focal (minimal productivity app). Three iterations, reward **0.98**.
+
+| | v1 | v2 | v3 |
+|-|----|----|-----|
+| Design quality | 4 | 4 | **5** |
+| Originality | 4 | 4 | **5** |
+| Craft | 2 | 4 | 4 |
+| Brief adherence | 2 | 5 | **5** |
+
+Iteration 1 had strong visual identity but a missing features section. Iteration 2 fixed the content. Iteration 3 resolved remaining craft gaps.
+
+![Focal landing page — iteration 3](examples/focal/v3.png)
+
+See [`examples/focal/`](examples/focal/) for all three iterations and the full scores JSON.
+
+---
+
 ## Stack
 
 - **Generator (baseline):** Claude Code CLI (`claude -p`)
