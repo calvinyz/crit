@@ -1,0 +1,9 @@
+services:
+  main:
+    environment:
+      - CLAUDE_CREDENTIALS_JSON
+      - CLAUDE_CODE_OAUTH_TOKEN
+      - PROMPT_NUM
+    volumes:
+      - ../evaluator:/evaluator
+      - ../prompts:/prompts
