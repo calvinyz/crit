@@ -1,0 +1,39 @@
+schema_version = "1.1"
+
+[task]
+name = "crit/ui-design-rl-training"
+description = "CRIT: Critique-driven Reward for Iterative Training on UI Design. Pluggable generator — swap in any model checkpoint via env vars."
+authors = []
+keywords = []
+
+[metadata]
+difficulty = "hard"
+category = "rl-environment"
+tags = ["ui-design", "rl", "iterative-refinement", "aesthetic", "training"]
+
+[agent]
+timeout_sec = 3600.0
+
+[verifier]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[environment.env]
+GENERATOR_MODEL = "${GENERATOR_MODEL:-claude-sonnet-4-6}"
+GENERATOR_API_BASE = "${GENERATOR_API_BASE:-}"
+GENERATOR_API_KEY = "${GENERATOR_API_KEY:-}"
+EVALUATOR_MODEL = "${EVALUATOR_MODEL:-claude-sonnet-4-6}"
+EVALUATOR_API_BASE = "${EVALUATOR_API_BASE:-}"
+EVALUATOR_API_KEY = "${EVALUATOR_API_KEY:-}"
+
+[verifier.env]
+
+[solution.env]
